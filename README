@@ -1,3 +1,5 @@
+NOTE: public public and private key in the certs folder are copies of the https://github.com/private-octopus/picoquic repository!
+
 ### SERVER ###
 
     To run the server specify the port with the -p option.
